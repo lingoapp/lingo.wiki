@@ -1,7 +1,7 @@
 # Installing Vmux on Debian Wheezy, January 2015
 
-I installed Debian 7.8.0 in Virtualbox first, to test and then repeated the steps on my own live server....
-Then:
+I installed Debian 7.8.0 in Virtualbox first, to test and then repeated the steps on my own live server.
+
 ***
 
 * apt-get install build-essential sudo openssh-server vim git
