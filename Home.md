@@ -1,6 +1,6 @@
 # Installing Vmux on Debian Wheezy, January 2015
 
-I installed Debian 7.8.0 in Virtualbox first to test, then repeated the steps on my own live server....
+I installed Debian 7.8.0 in Virtualbox first, to test and then repeated the steps on my own live server....
 Then:
 ***
 
