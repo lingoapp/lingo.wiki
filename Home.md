@@ -4,30 +4,26 @@ I installed Debian 7.8.0 in Virtualbox first, to test and then repeated the step
 Then:
 ***
 
-apt-get install build-essential sudo openssh-server vim git
-curl -sL https://deb.nodesource.com/setup | bash -
-apt-get install -y nodejs
-npm i -g gulp
-apt-get install redis-server
-cd /srv/www
-git clone https://github.com/malditogeek/vmux
-cd vmux
-npm i -g nodemon
-npm i coffee-script
-npm i express
-npm i everyauth
-npm i redis
-npm i helmet
-npm i ntwitter (returned: "npm WARN deprecated ntwitter@0.5.0: Unmaintained")
-
-    > replace with ftwitter?
-
-npm i connect-redis
-npm i jade
-in ./static/vmux.js and Bundler.js
-change "http://localhost" to "http://yourdomain.net":
-open a screen session and run vmux:
-npm start
-detach from screen session
-open URL http://yourdomain.net:5000
-
+* apt-get install build-essential sudo openssh-server vim git
+* curl -sL https://deb.nodesource.com/setup | bash -
+* apt-get install -y nodejs
+* npm i -g gulp
+* apt-get install redis-server
+* cd /srv/www
+* git clone https://github.com/malditogeek/vmux
+* cd vmux
+* npm i -g nodemon
+* npm i coffee-script
+* npm i express
+* npm i everyauth
+* npm i redis
+* npm i helmet
+* npm i ntwitter (returned: "npm WARN deprecated ntwitter@0.5.0: Unmaintained")
+* npm i connect-redis
+* npm i jade
+* in ./static/vmux.js and Bundler.js
+* change "http://localhost" to "http://yourdomain.net":
+* open a screen session and run vmux:
+* npm start
+* detach from screen session
+* open URL http://yourdomain.net:5000
