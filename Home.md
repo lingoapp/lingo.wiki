@@ -21,9 +21,10 @@ I installed Debian 7.8.0 in Virtualbox first, to test and then repeated the step
 * npm i ntwitter (returned: "npm WARN deprecated ntwitter@0.5.0: Unmaintained")
 * npm i connect-redis
 * npm i jade
-* in ./static/vmux.js and Bundler.js
-* change "http://localhost" to "http://yourdomain.net":
-* open a screen session and run vmux:
+* in ./static/vmux.js and Bundler.js change "http://localhost" to "http://yourdomain.net"
+
+* open a screen session in which to run vmux (screen -S vmux)
 * npm start
+
 * detach from screen session
 * open URL http://yourdomain.net:5000
