@@ -23,10 +23,13 @@ I installed Debian 7.8.0 in Virtualbox first, to test and then repeated the step
 * npm i ntwitter (returned: "npm WARN deprecated ntwitter@0.5.0: Unmaintained")
 * npm i connect-redis
 * npm i jade
-* in ./static/vmux.js and Bundler.js change "http://localhost" to "http://yourdomain.net"
+* After the above install type nano static/vmux.js and change "http://localhost" to "http://yourdomain.net"
+* Do the same for Bundler.js, type nano bundler.js
 
-* open a screen session in which to run vmux (screen -S vmux)
+* apt-get install screen (Screen is often used when a network connection to the terminal is unreliable, as a dropped network connection typically terminates all programs the user was running. Running the applications under screen means that the applications don't even know the terminal has detached, and allows the user to reattach the session later and continue working from where they left off.)
+
+* Start a screen session by typing screen -S vmux 
 * npm start
 
-* detach from screen session
+* detach from screen session by pressing control A and then D
 * open URL http://yourdomain.net:5000
