@@ -10,6 +10,7 @@ I installed Debian 7.8.0 in Virtualbox first, to test and then repeated the step
 * apt-get install -y nodejs
 * npm i -g gulp
 * apt-get install redis-server
+* mkdir /srv/www
 * cd /srv/www
 * git clone https://github.com/malditogeek/vmux
 * cd vmux
