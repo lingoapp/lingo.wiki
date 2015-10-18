@@ -33,3 +33,11 @@ Do a fresh Debian 7.8.0 install and then proceed with the following commands.
 
 * detach from screen session by pressing control A and then D ( You will come back to your original prompt, think of screen like another window, where you have started a program and minimized it)
 * open URL http://yourdomain.net:5000
+
+If you want to get this into production mode like https://mydomain.com
+
+Then install stunnel and your own turn/stun server. If you have a firewall, make sure port 3479, 3478, 443, 80 is open.
+
+Steps to take.  (content coming up soon)
+* 
+
