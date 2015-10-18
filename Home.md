@@ -5,6 +5,7 @@ I installed Debian 7.8.0 in Virtualbox first, to test and then repeated the step
 ***
 
 * apt-get install build-essential sudo openssh-server vim git
+* apt-get install curl
 * curl -sL https://deb.nodesource.com/setup | bash -
 * apt-get install -y nodejs
 * npm i -g gulp
