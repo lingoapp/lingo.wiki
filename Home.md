@@ -1,4 +1,4 @@
-# Installing Vmux on Debian Wheezy, January 2015
+# Installing Lingo on Debian Wheezy, January 2015
 
 Do a fresh Debian 7.8.0 install and then proceed with the following commands.
 
@@ -12,8 +12,8 @@ Do a fresh Debian 7.8.0 install and then proceed with the following commands.
 * apt-get install redis-server
 * mkdir /srv/www
 * cd /srv/www
-* git clone https://github.com/malditogeek/vmux
-* cd vmux
+* git clone https://github.com/lingoapp/lingo
+* cd lingo
 * npm i -g nodemon
 * npm i coffee-script
 * npm i express
@@ -28,7 +28,7 @@ Do a fresh Debian 7.8.0 install and then proceed with the following commands.
 
 * apt-get install screen (Screen is often used when a network connection to the terminal is unreliable, as a dropped network connection typically terminates all programs the user was running. Running the applications under screen means that the applications don't even know the terminal has detached, and allows the user to reattach the session later and continue working from where they left off.)
 
-* Start a screen session by typing screen -S vmux 
+* Start a screen session by typing screen -S lingo
 * npm start (This will start the program)
 
 * detach from screen session by pressing control A and then D ( You will come back to your original prompt, think of screen like another window, where you have started a program and minimized it)
